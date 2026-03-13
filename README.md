@@ -1,0 +1,2 @@
+# eaglercraft-client
+MyClient.html
